@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conalmedicas (demo)</title>
+<meta name="claude:search" content="Demo de rediseño del sitio web de Conalmedicas: home con carrusel y microanimaciones, catálogo de productos quirúrgicos por línea, ficha de cada producto y lista de cotización sin precios que arma la solicitud para el equipo comercial. Azul marino, azul y cian, con fotos médicas.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+
+<aside class="rail" aria-label="Contacto rápido">
+  <i aria-hidden="true"></i>
+  <a href="mailto:coordinacionventas@conalmedicas.com">coordinacionventas@conalmedicas.com</a>
+</aside>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Conalmedicas, inicio"><img class="w" src="img/logo-blanco.svg" alt=""><img class="c" src="img/logo.svg" alt=""></a>
+    <nav id="menu" aria-label="Principal">
+      <a href="#inicio" aria-current="true">Inicio</a><a href="#nosotros">Nosotros</a><a class="lk" href="#productos">Líneas</a><a href="https://conalmedicas.com/blog/" target="_blank" rel="noopener">Blog</a><a href="#contacto">Contacto</a>
+    </nav>
+    <a class="cq" href="#cotizacion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 4H5v17h14V4h-3M8 2.500h8v4H8zM8.500 12h7M8.500 16h5"/></svg><span>Cotización</span><b>0</b></a>
+    <button class="burger" aria-label="Menú" aria-expanded="false" aria-controls="menu"></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero dark" id="inicio" aria-roledescription="carrusel" aria-label="Presentación">
+  <div class="slide s1 on">
+    <div class="ph"><img src="img/s1.jpg" alt="Médico señalando imágenes diagnósticas de cráneo"></div>
+    <div class="cap"><div class="wrap">
+      <h1>Tecnología, investigación y desarrollo al servicio de nuestros pacientes y médicos</h1>
+      <div class="row"><a class="btn w" href="#productos">Conocer líneas</a><a class="tl" href="#contacto">Contáctenos</a></div>
+    </div></div>
+  </div>
+  <div class="slide s3">
+    <div class="ph"><img src="img/s3.jpg" alt="Equipo quirúrgico consultando una radiografía en una tableta"></div>
+    <div class="cap"><div class="wrap">
+      <h2>Somos excelencia en osteosíntesis que respalda sus procedimientos e intervención médica</h2>
+      <div class="row"><a class="btn w" href="#productos">Conocer líneas</a><a class="tl" href="#contacto">Contáctenos</a></div>
+    </div></div>
+  </div>
+  <div class="slide s2">
+    <div class="ph"><img src="img/s2.jpg" alt="Implante Fixoss a la medida fijado en un modelo de cráneo"></div>
+    <div class="cap"><div class="wrap">
+      <h2>Nuestra marca de implantes a la medida que integra soluciones de última tecnología a disposición de los cirujanos para el bienestar de sus pacientes.</h2>
+      <div class="row"><a class="btn w" href="https://fixoss.com/" target="_blank" rel="noopener">Conocer Fixoss</a><a class="tl" href="#contacto">Contáctenos</a></div>
+    </div></div>
+  </div>
+  <div class="ctl"><div class="wrap">
+    <div class="plate" role="group" aria-label="Elegir imagen"></div>
+    <button class="pp" aria-label="Pausar carrusel"><svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path class="pa" d="M4 2h3.5v14H4zM10.500 2H14v14h-3.500z"/><path class="pl" d="M4 2l11 7-11 7z"/></svg></button>
+  </div></div>
+</section>
+
+<section class="care" aria-labelledby="t-care">
+  <div class="wrap">
+    <div class="top">
+      <h2 id="t-care" class="rv">Tratamos con respeto y eficiencia al paciente</h2>
+      <p>Consideramos al paciente nuestra máxima prioridad, por lo cual, integramos nuestros procesos, productos y servicios. Ofrecemos al médico asesoría permanente y soporte técnico especializado en cada uno de sus procedimientos quirúrgicos.</p>
+    </div>
+    <div class="pan">
+      <article class="a on"><h3><button aria-expanded="true">Paciente</button></h3><p>Nuestra experiencia y el respaldo con la mejor marca de producto en cirugías permite la garantía de la recuperación del paciente.</p><svg class="ic" viewBox="0 0 512 512" aria-hidden="true"><path d="M422.2,352H391v-31c0.1-4.9-3.7-8.9-8.6-9c-0.1,0-0.1,0-0.2,0h-28c-5,0-9.1,4-9.2,9v31h-31.8c-5,0-9.1,4-9.2,9 v28c0.1,5,4.2,9,9.2,9H345v32c0.1,5,4.2,9,9.2,9h28c4.9,0,8.8-4,8.8-8.8c0-0.1,0-0.1,0-0.2v-32h31.2c4.9,0,8.8-4,8.8-8.8 c0-0.1,0-0.1,0-0.2v-28c0.1-4.9-3.7-8.9-8.6-9C422.4,352,422.3,352,422.2,352z M417,384h-30.8c-5,0-9.1,4-9.2,9v32h-18v-32 c0.1-4.9-3.7-8.9-8.6-9c-0.1,0-0.1,0-0.2,0H318v-18h32.2c4.9,0,8.8-4,8.8-8.8c0-0.1,0-0.1,0-0.2v-31h18v31c0.1,5,4.2,9,9.2,9H417 V384z"></path><path d="M369.8,253.2c-39.2,0-76,19.2-98.4,51.5c-1.9-0.6-3.7-1.1-5.4-1.7l-6.8-19.3c21-15.7,26.8-40.3,28.3-52.2 c14.1-3.8,27.1-20.4,32.3-42.4c2.8-11.9-1.3-23-10.2-27.6c-2.5-1.3-5.2-1.9-8-1.9c0.5-3.5,0.9-7.7,1.4-12.9 c1.2-12.1,1.9-24.4,1.9-27.5c0-2.2,0-4.5,0.1-6.9c0.4-19.1,0.8-43-20.3-64.3l0,0c-19-19.2-45.8-29.7-73.6-29 c-27.7,0.8-53.7,12.6-71.3,32.5c-0.5,0.6-1.1,1.2-1.6,1.8c-10.6,11.9-25.2,28.1-24.1,69.7c0.1,4.1,4,22.7,8,37 c-2.4,0.2-4.6,0.9-6.7,2.1c-8.5,4.6-12.5,15.4-9.8,27c5.2,22,18.2,38.6,32.4,42.4c1.7,11.7,7.6,36,28.1,51.7l-9,18.4 c-6.4,2-13.6,4-21.1,6.1C88,321.2,22,339.7,22,399.7v62.7c0,14.8,7.9,30.6,22.2,30.6h326.1c0.1,0,0.1,0,0.2,0 c66.2-0.4,119.6-54.4,119.2-120.6C489.3,306.5,435.8,253.2,369.8,253.2L369.8,253.2z M148.7,62.7c0.6-0.6,1.1-1.3,1.7-1.9 c15-17,37.4-27.1,61.2-27.7c24-0.7,47,8.4,63.3,24.8c17,17.2,16.6,36.9,16.2,54.2c0,2.5-0.1,4.8-0.1,7.1c0,1.5-0.1,4.6-0.4,8.5 c-3.4-12.6-8.1-24.7-14.6-31.8l-0.5-1c-1.7-3.5-5.9-4.9-9.4-3.1c-1.4,0.7-2.6,1.9-3.2,3.4c-11.3,24.8-22.5,23.8-41,22.2 c-2.1-0.2-4.3-0.4-6.6-0.5c-7-0.5-9.6,3.6-10.4,5.4c-2.3,5.3,0.9,11,6.7,17.8c-18.5-2.2-23.2-15.7-27.4-27.9 c-2.9-8.5-6.2-18.1-15.9-18.1c-9.4-0.2-18.4,3.7-24.8,10.7c-7.2,7.7-11.2,18.7-13.5,29.4c-0.9-3.7-1.6-7.5-2-11.3 C127.2,86.6,138.6,73.9,148.7,62.7z M151.4,225c-0.2-3.7-3.3-6.7-7-6.7c-0.1,0-0.2,0-0.3,0c-10.3,0-21.1-16.7-24.8-32.5 c-1.4-6,0.4-10.2,2.8-11.4c2.6-1.4,5.5,1.1,6.6,2.2c2.7,2.8,7.1,2.9,9.9,0.3c1.2-1.1,1.9-2.6,2.1-4.2c0.7-1.2,1-2.6,0.9-4 c-0.7-10.7,0-41.5,12.2-54.6c3.5-3.9,8.5-6.1,13.7-6.2c1.1,1.5,2.5,5.6,3.5,8.6c5.2,15,14.8,42.9,57.6,36.8c3.8-0.5,6.5-4.1,5.9-7.9 c-0.2-1.6-1-3.1-2.2-4.2c-3.4-3.1-6.6-6.4-9.6-9.9c16.5,1.4,33.2,2,47.1-19.9c8.8,16.4,13.3,49.1,14.5,62.1c0.3,3.6,3.3,6.4,7,6.4 c0.2,0,0.4,0,0.6,0c2.6-0.2,4.8-1.9,5.8-4.2c1.4-1.4,3.5-2.8,5.5-1.8c2.6,1.3,4.4,5.8,3,11.9c-3.7,15.7-14.5,32.5-24.8,32.5h-0.2 c-1.4,0-2.7,0.3-3.8,1.1c-2,1.2-3.2,3.4-3.3,5.7c-0.3,5.7-3,35-26.9,49.8c0,0-0.1,0-0.1,0.1c-9.3,5.7-20.9,8.6-34.4,8.6 c-13.5,0-25-3-34.3-8.8C155,259.9,151.8,230.7,151.4,225L151.4,225z M168.5,310.5l9.7-19.9c10,4.7,21.7,7.1,34.6,7.1 c12.8,0,24.2-2.3,34.2-6.7l7,19.9c0.7,2,2.3,3.6,4.3,4.3c1.7,0.6,3.6,1.2,5.5,1.8c-3.4,6.4-6.3,13.2-8.5,20.1 c-6.5,7.7-20.1,19.4-42.6,19.4c-15.4,0.2-30.1-6.2-40.5-17.6c-7.4-7.9-11.6-16.7-13-23.3c1.7-0.5,3.4-1.1,5-1.6 C166.2,313.5,167.6,312.2,168.5,310.5L168.5,310.5z M36,462.4v-62.7c0-49.4,57.7-65.5,103.9-78.5c2-0.5,3.9-1.1,5.9-1.6 c5.1,21.3,27.9,50.9,67,50.9c13.4,0.2,26.6-3.6,37.9-10.8c-5.5,48.9,19.5,96.2,63,119.3H44.2C39.7,479,36,470.1,36,462.4z M369.8,479c-58.5,0-105.9-47.4-105.9-105.9c0-58.5,47.4-105.9,105.9-105.9c58.5,0,105.9,47.4,105.9,105.9 C475.7,431.6,428.3,478.9,369.8,479z"></path></svg></article>
+      <article class="b"><h3><button aria-expanded="false">Médico</button></h3><p>Con Conalmedicas el médico encuentra la asesoría y el acompañamiento de profesionales de la más alta calidad.</p><svg class="ic" viewBox="0 0 488.2 500" aria-hidden="true"> <g> <g> <path d="M7.1,495.9h474.1c1.2-55.4-14.6-106.6-45.8-148.3l0,0c-30.7-41.7-73.5-71.5-123.8-86l-10-2.9l7.9-6.8 c22.2-19.1,35-46.8,35-76v-71.6c0-55.3-45-100.2-100.2-100.2c-55.3,0-100.2,45-100.2,100.2v71.6c0,29.2,12.8,56.9,35,76l8,6.9 l-10.1,2.8C74,290.4,3.4,388.4,7.1,495.9z M164.5,88.1c7.7-37.7,41.2-65,79.6-65s71.9,27.3,79.6,65l1.4,6.8h-42.2l-1.3-3.7 c-6.9-19.4-23.9-26.3-37.5-26.3c-13.6,0-30.6,6.9-37.5,26.3l-1.3,3.7h-42.2L164.5,88.1z M264.9,104.3c0,11.4-9.3,20.8-20.8,20.8 c-13.7-0.6-20.7-10.9-20.7-20.7c0-9.9,7-20.2,20.4-20.7c0,0,0,0,0,0C255.6,83.6,264.9,92.9,264.9,104.3z M162.9,176.1l0-0.2v-62.1 h42.4l1.3,3.7c6.9,19.4,23.9,26.3,37.5,26.3c0,0,0,0,0,0c13.6,0,30.5-6.9,37.5-26.3l1.3-3.7h42.4v62.1 c-2.3,55.6-43.7,80.9-81.2,80.9c0,0,0,0,0,0C206.6,256.7,165.2,231.5,162.9,176.1z M290.3,266.5L244.1,325l-47.2-58.9l17.7,5.6 c18.2,5.8,40,5.9,58.3,0.2L290.3,266.5z M26.9,471c5.3-88,68.1-166.3,152.9-190.4l3.6-1l60.8,76l60.2-76.1l3.6,1 C391.7,304,456.3,384.2,461.5,471l0.4,6H26.5L26.9,471z"/> <rect x="117.7" y="390.2" width="59.3" height="19"/> <polygon points="291.1,431.4 367.5,431.4 367.5,412.4 338.3,412.4 338.3,372.1 319.3,372.1 319.3,412.4 291.1,412.4 "/> <path d="M343.9,366.4"/> </g> </g> </svg></article>
+      <article class="c"><h3><button aria-expanded="false">Institución</button></h3><p>Nuestros altos estándares en servicio y suministros hacen que seamos la primera opción de grandes instituciones.</p><svg class="ic" viewBox="0 0 488.2 500" aria-hidden="true"> <g> <g> <path d="M397,169.7V87.6h14.1c5,0,9-4.1,9-9V22.7h-352v64.8h23.1v82.1H17c-5,0-9,4.1-9,9V486c0,5,4.1,9,9,9h454.2 c5,0,9-4.1,9-9V169.7H397z M291.8,354.7v122.2h-95.5V354.7H291.8z M178.3,336.7v140.3h-69V87.6h269.7v389.4h-69V336.7L178.3,336.7 z M91.2,247.9v44.3H54.7v18.1h36.5v44.3H54.7v18.1h36.5v44.3H54.7v18.1h36.5v42H26V187.7h65.1v42H54.7v18.1H91.2z M402,40.8v28.7 H86.1V40.8H402z M397,434.9h36.5v-18.1H397v-44.3h36.5v-18.1H397v-44.3h36.5v-18.1H397v-44.3h36.5v-18.1H397v-42h65.1v289.2H397 V434.9z"/> <polygon points="253.1,149.6 253.1,116.2 235,116.2 235,149.6 201.6,149.6 201.6,167.7 235,167.7 235,201.1 253.1,201.1 253.1,167.7 286.5,167.7 286.5,149.6 "/> </g> </g> </svg></article>
+    </div>
+  </div>
+</section>
+
+<section class="ally" id="alianza" aria-labelledby="t-ally">
+  <div class="wrap">
+    <h2 id="t-ally" class="hd rv">Alianza estratégica</h2>
+    <div class="join">
+      <div class="jl"><img src="img/logo-blanco.svg" alt="Conalmedicas"><p>Líder en atención, servicio al cliente y soporte técnico</p></div>
+      <div class="jr"><img src="img/zimmer.svg" alt="Zimmer Biomet"><p>Líder mundial en osteosíntesis craneomaxilofacial</p></div>
+      <svg class="bone" viewBox="0 0 348 72" aria-hidden="true"></svg>
+    </div>
+    <div class="facts">
+      <p class="big"><b aria-hidden="true"><i style="font-style:normal" data-n="95">95</i><small>%</small></b><span><span class="vh" style="margin:0">El 95% </span>de los médicos califican a Conalmedicas S.A.S con un excelente servicio.</span></p>
+      <div class="fl">
+        <div class="dr"><svg class="ic" viewBox="0 0 512 512" aria-hidden="true"><path d="M97.1,267.1c-0.5,0-1.1-0.1-1.6-0.2c-35.4-9.5-65.7-23.2-87.6-39.5c-2.7-2-3.2-5.7-1.2-8.4s5.7-3.2,8.4-1.2 c20.7,15.4,49.6,28.4,83.5,37.5c3.2,0.9,5.1,4.1,4.2,7.3C102.2,265.3,99.8,267.1,97.1,267.1L97.1,267.1z"></path><path d="M265.3,508h-215c-8.9,0.1-17.3-3.7-23-10.5c-5.8-7.1-7.6-16.5-5.1-25.2c15.8-53.8,37.3-127,16-143.3 c-6.1-4.6-12.6-8.7-18.9-12.6c-3.8-2.3-7.5-4.6-11.1-7c-2.7-1.9-3.4-5.6-1.6-8.3c1.8-2.7,5.5-3.4,8.2-1.6c3.5,2.3,7.1,4.6,10.7,6.8 c6.6,4.1,13.4,8.3,19.9,13.3c27.8,21.3,6.8,92.8-11.7,155.9c-1.7,5.3-0.4,11.2,3.4,15.3c3.3,3.5,7.9,5.5,12.7,5.4h215.4 c7,0,13.2-4.5,15.3-11.1c5.3-17.4,17.3-38.6,23-43.1c17.4-13.7,29.7-12.1,44-10.3c7.8,1.2,15.8,1.6,23.7,1.3 c24.3-1.4,43.4-9.8,53.9-23.8c8.5-11.4,11-26,7.1-42.5c-1-4.3-2.2-8.4-3.4-12.3c-4.6-15.2-8.9-29.5,4.4-44 c8.9-9.4,13-18.2,12.4-26.4c-0.5-5.7-3.2-11-7.5-14.8c-2.6-2-3.1-5.8-1-8.4c1-1.2,2.3-2,3.9-2.2c7.4-1.1,21.1-11.7,24.2-23.6 c2.3-8.7-1.4-16.7-10.8-24c-1.3-1-2.1-2.4-2.3-4c-2-16.9,22.7-28.2,33.4-32.2c6.4-2.4,10.1-5.6,10.9-9.5c1.1-5.3-2.8-12.2-6.9-16.4 c-19.5-19.9-37.7-40.9-54.6-63c-7.7-10.2-9.5-23.6-4.9-35.5c5-13.4,6.7-27.8,5-42c-0.3-3.3,2.2-6.2,5.5-6.4c3.2-0.2,6.1,2.1,6.4,5.3 c1.9,16.1-0.1,32.5-5.9,47.7c-3.1,8-1.8,17,3.4,23.8c16.5,21.6,34.4,42.2,53.5,61.7c6.4,6.4,12.4,17,10.1,27.3 c-1.2,5.6-5.4,13.2-18.4,18.2c-8.9,2.9-17,7.9-23.6,14.5c-1.2,1.6-1,3.8,0.4,5.1c9.3,8,13.3,20.5,10.3,32.4 c-4,12.7-12.9,23.2-24.7,29.2c3.2,4.8,5.1,10.3,5.6,16c0.9,11.7-4.4,23.6-15.6,35.5c-8.2,8.9-6.2,17.2-1.7,32.3 c1.2,4.1,2.5,8.4,3.6,13c4.7,20,1.5,38.1-9.2,52.4c-12.7,16.9-35,27.1-62.9,28.6c-8.7,0.4-17.3-0.1-25.9-1.4 c-13.4-1.7-21.5-2.7-35,7.8c-3,2.4-14,20.9-18.9,37.1C288.4,500,277.5,508,265.3,508L265.3,508z"></path><path d="M428.8,109.6c-3.8-7.1-8.3-13.9-13.3-20.3c-4.4-5.9-9.4-12.7-9.9-15.8c-0.7-5.9-0.2-11.8,1.6-17.4 c2.3-9,3.8-18.2,4.5-27.5c0.2-7.5-0.7-15-2.8-22.3c-0.8-3.2-4-5.2-7.3-4.4s-5.2,4-4.4,7.3l0,0c1.7,6,2.5,12.3,2.4,18.5 c-0.6,8.6-2,17.2-4.2,25.6c-2.2,7.1-2.8,14.6-1.9,21.9c0.9,6.2,6.1,13.2,12.1,21.4c4.6,5.8,8.7,11.9,12.2,18.4 c1.7,3.7,0.1,8.2-3.6,9.9c-13.8,7.9-24.1,20.6-29.2,35.7c-3,8.1-2.5,17.1,1.4,24.8c5.3,9.7,10.9,30.7,12.9,44.7 c-88.5-7.2-147.6-15.6-176-25c0.6-7.4,1.7-15.2,2.9-22.9c3.6-23.7,7.3-48.2-11.5-55.1c-28.1-10.3-39,12.3-47,28.7 c-5.2,10.6-10,20.6-17.5,22.1c-3,0.6-4.4-0.4-8-13.8c-1.4-5.7-3.3-11.2-5.6-16.6c-7.5-15.9-21.6-22.2-37.7-16.9 c-7.4,2.3-13.4,7.8-16.2,15c-6.1,15.4,1,35.8,5.7,44.4c15.5,29.8,28.3,60.9,38.2,93c3.3,9.8,6.1,18.3,8.9,25.6 c11.4,28.9,30.7,46,59,52.4c23.1,5.9,45.9,13.1,68.3,21.5c39.3,13.8,77.1,27.1,103.7,27.1c8.8,0.5,17.6-1.8,25.1-6.5 c15.1-10.8,11.4-23.2,7.6-36.3c-4.3-14.6-9.6-32.6,1.5-61.9c0.2-0.4,0.9-2.7,1.1-3.2c6.2-20.6,9.6-41.9,10.3-63.4 c0-0.6-0.1-3.3-0.1-4c-1.2-14.9-8-42-14.9-54.8c-2.2-4.9-2.4-10.5-0.5-15.6c4-12,12.3-22.1,23.2-28.5 C429.5,130.8,433.5,119.2,428.8,109.6C428.8,109.6,428.8,109.6,428.8,109.6L428.8,109.6z M343.4,236.9c7.6,0.8,15.5,1.5,23.7,2.3 c-0.9,6.4-2,13.1-3.2,19.5c-7.4-1-15.2-2-23.2-3.2C341.8,248.9,342.8,242.4,343.4,236.9L343.4,236.9z M338.6,267.3 c7.9,1.2,15.7,2.2,23,3.2c-1.6,7.8-3.1,14.5-4.2,19c-5.7-1.3-11.6-2.8-17.8-4.3l-4.4-1.1C336.1,280,337.3,274,338.6,267.3 L338.6,267.3z M303.9,232.4c8.7,1.1,17.9,2.2,27.6,3.3c-0.6,5.3-1.6,11.7-2.7,18.1c-8.9-1.3-17.8-2.8-26.7-4.3 C302.9,243.5,303.5,237.6,303.9,232.4z M300.7,261.4c8.6,1.4,17.4,2.8,26,4.1c-1.2,6.2-2.3,11.8-3.1,15.7 c-7.9-1.9-16.2-3.7-24.8-5.4C299.3,272.2,300,267.1,300.7,261.4z M264.7,226.6c8.3,1.4,17.4,2.8,27.3,4.2c-0.4,5-1,10.8-1.7,16.6 c-9.3-1.6-18.3-3.3-26.6-5C264.1,237,264.4,231.5,264.7,226.6L264.7,226.6z M263.1,254.5c8.1,1.6,16.8,3.2,25.7,4.8 c-0.7,5.6-1.4,10.6-1.9,14.3c-8.3-1.3-16.4-3.2-24.5-5.7C262.7,264.7,262.9,260,263.1,254.5L263.1,254.5z M252.8,224.4 c-0.3,4.8-0.6,10.2-0.9,15.5c-8.8-1.8-17.4-4-25.9-6.8c-0.9-3.5-1.6-7-2.1-10.6c-0.3-1.7-0.4-3.4-0.5-5.2 C233.1,220.3,242.9,222.6,252.8,224.4L252.8,224.4z M251.3,252.1c-0.2,4.2-0.4,8.1-0.5,11.3c-7.7-3.4-14.3-8.9-18.9-15.9 C237.4,249,244,250.5,251.3,252.1L251.3,252.1z M384.8,393.4c-18,12.9-71-5.7-117.8-22.1c-22.8-8.5-46-15.9-69.6-21.9 c-24.5-5.5-40.5-19.9-50.5-45.1c-2.7-6.9-5.5-15.3-8.7-25c-10.1-32.8-23.2-64.5-39.1-94.9c-4.2-7.8-9.2-23.9-5.1-34.3 c1.5-3.9,4.8-6.9,8.8-8c2.3-0.8,4.7-1.2,7.2-1.3c6.9,0,12.2,4,15.9,11.9c2,4.7,3.7,9.6,4.9,14.6c2.9,10.8,7,25.5,22,22.4 c13.3-2.7,19.7-15.9,25.9-28.7c9.1-18.7,15-28.9,32.1-22.7c8.9,3.3,7.3,18.8,3.8,42c-1.5,9.2-2.6,18.4-3.2,27.7 c-0.1,0.6-0.1,1.2-0.1,1.8c-0.2,4.9,0,9.8,0.7,14.6c0.7,4.8,1.8,9.6,3.2,14.3c0.1,0.6,0.3,1.2,0.6,1.8c8.6,25.9,28.3,38,69.9,45 c18.5,3.1,76,17.1,76.5,17.3c8.3,1.9,16.7,3.3,25.2,4.1c-6.9,20.5-6.7,42.8,0.4,63.2C391.8,383.7,392.6,387.8,384.8,393.4 L384.8,393.4z M391.3,295.2c-7.4-0.6-14.8-1.6-22.1-3.2c1.1-4.7,2.7-11.8,4.4-20.1c8.5,1,16.2,1.9,22.6,2.4 C394.8,281.5,393.2,288.5,391.3,295.2L391.3,295.2z M398.1,262.6c-6.2-0.6-13.8-1.4-22.3-2.4c1.2-6.5,2.3-13.3,3.2-19.9 c6.8,0.6,13.8,1.2,21,1.8C399.8,248.9,399.1,255.8,398.1,262.6z"></path></svg><p>Zimmer Biomet, la marca más usada, segura y confiable para cirugías ortognáticas y reconstructivas maxilofaciales en el mundo.</p></div>
+        <div class="dr"><svg class="ic" viewBox="0 0 511 511" aria-hidden="true"><g> <path d="M106.8,189.6c0,82.5,67.2,149.7,149.7,149.7s149.7-67.2,149.7-149.7S339,39.9,256.5,39.9 S106.8,107.1,106.8,189.6z M256.5,59.9c71.5,0,129.7,58.2,129.7,129.7S328,319.4,256.5,319.4s-129.7-58.2-129.7-129.7 S185,59.9,256.5,59.9z"></path> <path d="M164.1,171.8l38.7,38.1l-8.9,53.6c-0.6,3.7,0.9,7.5,4,9.7c3.1,2.2,7.1,2.5,10.5,0.8l48.2-25l48.2,25 c3.3,1.7,7.4,1.5,10.5-0.8c3.1-2.2,4.6-6,4-9.7l-8.9-53.6l38.7-38.1c2.7-2.7,3.7-6.6,2.5-10.2c-1.2-3.6-4.3-6.2-8-6.8l-53.7-8.1 l-24.3-48.6c-1.7-3.4-5.1-5.5-8.9-5.5c-3.8,0-7.2,2.1-8.9,5.5l-24.3,48.6l-53.7,8.1c-3.7,0.6-6.8,3.2-8,6.8 C160.4,165.2,161.4,169.2,164.1,171.8z M231.4,165.7c3.2-0.5,6-2.5,7.4-5.4l17.7-35.4l17.7,35.4c1.5,2.9,4.2,4.9,7.4,5.4l39.1,5.9 l-28.2,27.7c-2.3,2.3-3.4,5.5-2.8,8.7l6.5,39l-35.1-18.2c-1.4-0.7-3-1.1-4.6-1.1s-3.2,0.4-4.6,1.1l-35.1,18.2l6.5-39 c0.5-3.2-0.5-6.5-2.8-8.7l-28.2-27.7L231.4,165.7z"></path> <path d="M266.5,10c0,5.5-4.5,10-10,10c-5.5,0-10-4.5-10-10s4.5-10,10-10C262,0,266.5,4.5,266.5,10z"></path> <path d="M209.5,5.9c-84,21.4-142.6,97-142.6,183.7c0,53.9,22.7,104.7,62.4,140.6l-60.1,106c-1.9,3.4-1.7,7.6,0.6,10.8 c2.3,3.2,6.3,4.7,10.1,3.9l68.3-14.2l24,67.6c1.3,3.7,4.6,6.3,8.5,6.6c3.9,0.3,7.6-1.6,9.6-5l66.3-116.5L322.8,506 c1.8,3.1,5.1,5,8.7,5c0.3,0,0.6,0,0.9,0c3.9-0.3,7.2-2.9,8.5-6.6l24-67.6l68.3,14.2c3.8,0.8,7.8-0.7,10.1-3.9 c2.3-3.2,2.5-7.4,0.6-10.8l-60.1-106c39.8-36,62.4-86.7,62.4-140.6c0-86.8-58.6-162.3-142.6-183.7c-5.3-1.4-10.8,1.9-12.1,7.2 s1.9,10.8,7.2,12.1c75.1,19.2,127.6,86.8,127.6,164.4c0,94.5-76.7,169.7-169.7,169.7c-93,0-169.7-75.3-169.7-169.7 c0-77.6,52.5-145.2,127.6-164.4c5.3-1.4,8.6-6.8,7.2-12.1C220.2,7.7,214.8,4.5,209.5,5.9z M183.7,477.1l-19.6-55.3 c-1.7-4.7-6.5-7.5-11.4-6.4l-55.2,11.5L145,343c27.7,20.2,60.6,32.5,94.8,35.5L183.7,477.1z M360.4,415.4c-4.9-1-9.8,1.7-11.4,6.4 l-19.6,55.3l-56.1-98.6c34.2-3,67-15.3,94.8-35.5l47.6,83.9L360.4,415.4z"></path></g></svg><div><p>La línea Zimmer Biomet cuenta con aprobación de la FDA.</p><p>Conalmedicas S.A.S cuenta con certificación de calidad ISO 9001 2015, y certificación de Capacidad de Almacenamiento y Acondicionamiento (CCAA) del INVIMA.</p></div></div>
+        <a class="btn" href="#productos">Conocer líneas <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h14M10 3l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gar dark" id="nosotros" aria-labelledby="t-gar">
+  <div class="g">
+    <figure><img src="img/cirujano.jpg" alt="Cirujano con tapabocas y gorro durante un procedimiento"></figure>
+    <div class="t">
+      <h2 id="t-gar" class="rv">Nuestra garantía de calidad certificada</h2>
+      <p>Por más de 20 años Conalmedicas se ha consolidado como un proveedor de productos y servicios de la más alta calidad, generando gran satisfacción en nuestros clientes.</p>
+      <p>Esto nos ha permitido el reconocimiento de instituciones, cirujanos y personal asistencial, como la compañía más confiable para la seguridad de sus pacientes.</p>
+      <p>De igual manera, nuestros procesos son eficientes en tiempos y en relación de precio y calidad.</p>
+      <a class="btn w" href="#contacto">Contáctenos</a>
+    </div>
+  </div>
+</section>
+
+<section class="marcas dark" aria-labelledby="t-mar">
+  <div class="wrap">
+    <h2 id="t-mar" class="rv">Marcas aliadas</h2>
+    <ul>
+      <li><a href="https://fixoss.com/" target="_blank" rel="noopener"><img src="img/l-fixoss.png" alt="Fixoss"></a></li>
+      <li><a href="#linea-maxilofacial"><img src="img/l-zimmer.png" alt="Zimmer Biomet"></a></li>
+      <li><a href="#linea-ortopedia-y-trauma"><img src="img/l-bio.png" alt="Biomecánica Stars"></a></li>
+      <li><a href="#linea-ortopedia-y-trauma"><img src="img/l-tst.png" alt="TST"></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="info" id="contacto" aria-labelledby="t-inf">
+  <img src="img/ct.jpg" alt="Médica y paciente revisando información en una tableta">
+  <div class="wrap">
+    <h2 id="t-inf" class="rv">¿Necesitas más información?</h2>
+    <p class="l">Seamos el equipo que tus pacientes necesitan.</p>
+    <div class="dir">
+      <a href="tel:+573164467522"><b>Comercial</b><span>+57 316 4467522</span></a>
+      <a href="tel:+573168746430"><b>Pedidos</b><span>+57 316 8746430</span></a>
+      <a href="mailto:coordinacionventas@conalmedicas.com"><b>Correo</b><span>coordinacionventas@<wbr>conalmedicas.com</span></a>
+    </div>
+    <a class="btn" href="#productos">Cotizar productos</a>
+  </div>
+</section>
+</main>
+
+<main id="v-cat" class="view" hidden>
+  <section class="chd dark">
+    <img src="img/cab.jpg" alt="">
+    <div class="wrap">
+      <h1 tabindex="-1">Líneas de productos</h1>
+      <label class="srch"><span class="vh">Buscar un producto</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.500" cy="8.500" r="6"/><path d="M13 13l5 5"/></svg><input id="buscar" type="search" placeholder="Buscar: placas, tórax, titanio" autocomplete="off"></label>
+    </div>
+  </section>
+  <nav class="tabs" aria-label="Líneas"><div class="wrap"></div></nav>
+  <div class="wrap" id="res" aria-live="polite"></div>
+  <section class="fix dark"><div class="wrap">
+    <div><h2>Fixoss: productos a la medida</h2><p>Somos integradores de soluciones tecnológicas para reconstrucciones y planeaciones personalizadas en procedimientos quirúrgicos.</p><a class="btn w" href="https://fixoss.com/" target="_blank" rel="noopener">Conocer Fixoss</a></div>
+    <img src="img/s2.jpg" alt="Implante Fixoss a la medida fijado en un modelo de cráneo" loading="lazy">
+  </div></section>
+</main>
+
+<main id="v-det" class="view" hidden></main>
+
+<main id="v-cot" class="view" hidden>
+  <div class="wrap cot">
+    <div class="cl">
+      <h1 tabindex="-1">Su cotización</h1>
+      <p class="sub">Indique las cantidades y envíe la solicitud. Le respondemos con la cotización a su correo.</p>
+      <div id="items"></div>
+    </div>
+    <form id="form" novalidate>
+      <h2>Sus datos</h2>
+      <fieldset><legend>Solicito como</legend>
+        <div class="seg"><label><input type="radio" id="rol-m" name="rol" value="Médico" checked><span>Médico</span></label><label><input type="radio" id="rol-i" name="rol" value="Institución"><span>Institución</span></label><label><input type="radio" id="rol-p" name="rol" value="Paciente"><span>Paciente</span></label></div></fieldset>
+      <div class="fd"><label for="nombre">Nombre completo</label><input id="nombre" autocomplete="name" required><small></small></div>
+      <div class="fd"><label for="empresa">Nombre empresa <i>(opcional)</i></label><input id="empresa" autocomplete="organization"><small></small></div>
+      <div class="two">
+        <div class="fd"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required><small></small></div>
+        <div class="fd"><label for="telefono">Teléfono</label><input id="telefono" type="tel" autocomplete="tel" required><small></small></div>
+      </div>
+      <div class="fd"><label for="mensaje">Observaciones <i>(opcional)</i></label><textarea id="mensaje" rows="3" placeholder="Fecha de la cirugía, medidas, ciudad de entrega"></textarea><small></small></div>
+      <div class="fd ck"><label><input id="acepto" type="checkbox" required><span>Acepto la <a href="https://conalmedicas.com/politica-tratamiento-de-datos/" target="_blank" rel="noopener">política de tratamiento de datos</a></span></label><small></small></div>
+      <button class="btn" type="submit">Solicitar cotización</button>
+      <p class="err" role="alert"></p>
+    </form>
+  </div>
+  <div class="wrap done" id="done" hidden></div>
+</main>
+<div class="toast" role="status"></div>
+
+<footer>
+  <div class="wrap">
+    <div class="f">
+      <img src="img/logo.svg" alt="Conalmedicas, Innovación para el Bienestar Humano">
+      <div><h3>Dirección</h3><p>Calle 5B3 #37-129 Cali – Colombia</p><h3>Correo electrónico</h3><a href="mailto:coordinacionventas@conalmedicas.com">coordinacionventas@<wbr>conalmedicas.com</a></div>
+      <div><h3>Comercial</h3><a href="tel:+573164467522">+57 316 4467522</a><h3>Pedidos</h3><a href="tel:+573168746430">+57 316 8746430</a></div>
+      <div><h3>Política de datos</h3><p>En cumplimiento de las normativas legales que busca una adecuada protección a sus datos personales, usted puede consultar nuestra política de tratamiento de datos haciendo <a href="https://conalmedicas.com/politica-tratamiento-de-datos/" target="_blank" rel="noopener">Clic Aquí</a></p></div>
+    </div>
+    <div class="end">
+      <span>Todos los derechos reservados. 2020</span>
+      <div class="so"><span>Síguenos en:</span>
+        <a href="https://www.facebook.com/Conalmedicas" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.700 22v-8.500h2.900l.5-3.500h-3.400V7.800c0-1 .4-1.800 1.900-1.800h1.700V2.900C16.900 2.800 16 2.700 15 2.700c-3 0-4.900 1.800-4.900 4.900V10H7v3.500h3.100V22z"/></svg></a>
+        <a href="https://www.instagram.com/conalmedicas/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.500 2h9A5.500 5.500 0 0 1 22 7.500v9a5.500 5.500 0 0 1-5.500 5.500h-9A5.500 5.500 0 0 1 2 16.500v-9A5.500 5.500 0 0 1 7.500 2zm0 2A3.500 3.500 0 0 0 4 7.500v9A3.500 3.500 0 0 0 7.500 20h9a3.500 3.500 0 0 0 3.500-3.500v-9A3.500 3.500 0 0 0 16.500 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.300-3.500a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400z"/></svg></a>
+        <a href="https://co.linkedin.com/company/conalmedicas-colombia" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M3 8.800h4V21H3zM5 3a2.200 2.200 0 1 1 0 4.400A2.200 2.200 0 0 1 5 3zm4.500 5.800h3.800v1.700c.6-1 1.900-2 3.800-2 4 0 4.900 2.500 4.900 5.900V21h-4v-5.900c0-1.500-.1-3.200-2.100-3.200s-2.400 1.500-2.400 3.100v6h-4z"/></svg></a>
+        <a href="https://twitter.com/conalmedicas?lang=es" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2 3h6.300l4.600 6.200L18.300 3H21l-6.900 7.900L22 21h-6.200l-5-6.600L5 21H2.300l7.300-8.400zm3.900 1.900L16.700 19.200h1.500L7.500 4.900z"/></svg></a>
+        <a href="https://www.youtube.com/channel/UCsnZFvsqZWsrK-LSuMQ1E9A" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 5h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3zm5 3.800v6.400l5.500-3.200z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="bar dark"><a href="#productos">Cotizar productos</a><a href="tel:+573164467522">Llamar</a></div>
+<script src="productos.js"></script>
+<script src="site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
